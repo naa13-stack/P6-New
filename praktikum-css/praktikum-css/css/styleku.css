@@ -1,0 +1,143 @@
+/* ===== styleku.css ===== */
+/* CSS eksternal untuk burung.html (Perkutut Jawa) */
+
+body{
+    font-family: 'Trebuchet MS', Verdana, sans-serif;
+    background-color: #fdf6e3;
+    margin: 0;
+    color: #3b2f2f;
+}
+
+/* Header + kutipan Soekarno */
+#header{
+    background-color: #5b3a29;
+    color: #fdf6e3;
+    padding: 30px 20px;
+    text-align: center;
+}
+#header h1{
+    margin: 0 0 15px 0;
+    font-size: 28px;
+}
+blockquote{
+    font-style: italic;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+#soekarno{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    font-style: normal;
+    color: gold;
+}
+
+/* Menu navigasi */
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: #8a5a3c;
+    margin: 0;
+    padding: 12px 0;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+ul li a:hover{
+    text-decoration: underline;
+}
+
+/* Galeri gambar burung di atas */
+.gambar{
+    text-align: center;
+    background-color: #e8d9c3;
+    padding: 20px;
+}
+.gambar img{
+    width: 40%;
+    max-width: 320px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 3px solid #8a5a3c;
+}
+
+/* Isi deskripsi */
+.isi{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+    line-height: 1.7;
+    text-align: justify;
+}
+.jawa{
+    color: #8a5a3c;
+    font-weight: bold;
+}
+
+/* Profil & Budidaya */
+#profil, #beternak{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    background-color: white;
+    border-left: 5px solid #8a5a3c;
+}
+#profil h3, #beternak h3{
+    color: #5b3a29;
+}
+#beternak h4{
+    color: #8a5a3c;
+    margin-bottom: 4px;
+}
+
+/* Koleksi foto burung */
+.koleksi{
+    text-align: center;
+    background-color: black;
+    padding: 15px;
+}
+.koleksi img{
+    width: 22%;
+    margin: 5px;
+}
+
+/* Promo di bagian bawah */
+.promo{
+    background-color: #fff3cd;
+    text-align: center;
+    padding: 25px 20px;
+}
+.promo h2{
+    color: #c0392b;
+}
+.promo h3{
+    color: #c0392b;
+}
+#Wa{
+    font-weight: bold;
+    color: #1b7f3a;
+}
+.promo ol{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.promo ol li a{
+    color: #5b3a29;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid #5b3a29;
+    padding: 6px 14px;
+    border-radius: 4px;
+}
+.promo ol li a:hover{
+    background-color: #5b3a29;
+    color: white;
+}

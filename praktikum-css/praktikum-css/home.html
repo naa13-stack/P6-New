@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ID">
+    <head>
+        <title>Alpukat</title>
+        <meta name="description" content="khasiat alpukat">
+        <style>
+            /* a. Seting background dan font halaman web */
+            body{
+                background-color: lightblue;
+                font-family: 'Lucida Sans', Verdana, sans-serif;
+            }
+
+            /* b. Seting selector setiap paragraph dan heading 1 */
+            h1{
+                text-align: center;
+                color: blueviolet;
+            }
+            p{
+                text-align: justify;
+                width: fit-content;
+            }
+
+            /* c. Class "center" untuk gambar berada di posisi tengah */
+            .center{
+                width: 50%;
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            /* d. Class "foto" untuk background hitam dan ukuran gambar 23% */
+            .foto{
+                background-color: black;
+                text-align: center;
+                padding: 10px;
+            }
+            .foto img{
+                width: 23%;
+            }
+
+            /* e. Class "cod" dan paragraph di dalamnya */
+            .cod {
+                margin: auto;
+                width: 80%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .cod p {
+                background-color: aqua;
+                border: 1px dotted red;
+                text-align: center;
+                font-weight: bold;
+                color: blue;
+                padding: 10px;
+            }
+
+            /* f. Desain bagian promo (judul + harga + tombol pesan) */
+            .promo{
+                background-color: lightblue;
+                text-align: center;
+                padding: 20px;
+                margin-top: 10px;
+            }
+            .promo h2{
+                color: red;
+                margin: 0 0 10px 0;
+            }
+            .promo h3{
+                color: red;
+                font-weight: normal;
+            }
+            #tombol{
+                background-color: gold;
+                border: none;
+                padding: 10px 25px;
+                font-weight: bold;
+                font-size: 16px;
+                border-radius: 4px;
+                cursor: pointer;
+                margin: 10px auto;
+                display: block;
+            }
+
+            /* B.1 Modifikasi text: highlight kata yang ditebalkan */
+            strong{
+                color: darkgoldenrod;
+                background-color: #fff6da;
+                padding: 0 3px;
+            }
+
+            /* B.2 Tabel harga alpukat, setiap baris beda warna */
+            table{
+                border-collapse: collapse;
+                width: 80%;
+                margin: 20px auto;
+                background-color: white;
+            }
+            caption{
+                font-weight: bold;
+                margin-bottom: 8px;
+                color: blueviolet;
+            }
+            th{
+                background-color: #2d7dd2;
+                color: white;
+                padding: 8px;
+            }
+            td{
+                padding: 8px;
+                text-align: center;
+                border: 1px solid #cfe2f3;
+            }
+            tr:nth-child(odd) td{
+                background-color: #eaf3fb;
+            }
+            tr:nth-child(even) td{
+                background-color: #d0e6f7;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Alpukat Buah Nikmat Kaya Manfaat</h1>
+        <img src="images/alpukat.jpg" alt="buah alpukat" class="center"/>
+        <p>
+            Alpukat merupakan jenis buah yang memiliki kandungan lemak tinggi,
+            sekitar 20 kali lebih tinggi dibanding buah-buahan lain.
+            Nama latin tanaman alpukat adalah Persea americana, diyakini berasal dari Amerika Tengah.
+            Buah ini dikenalkan ke Indonesia oleh Hindia Belanda sekitar tahun 1920-1930.
+            Belanda saat itu membawa alpukat ke Indonesia untuk memenuhi kebutuhan lemak masyarakat yang tinggal di pegunungan.
+        </p>
+        <p>
+            Di Indonesia, tanaman alpukat masih merupakan tanaman pekarangan, belum
+            dibudidayakan dalam skala usahatani.
+            Daerah penghasil alpukat adalah Jawa Barat, Jawa Timur, sebagian Sumatera, Sulawesi Selatan, dan Nusa Tenggara.
+        </p>
+        <p>
+            Pohon Alpukat, dengan batang mencapai tinggi 20 m dengan daun sepanjang 12 hingga 25 cm.
+            Bunganya tersembunyi dengan warna hijau kekuningan dan ukuran 5 hingga 10 milimeter.
+            Ukurannya bervariasi dari 7 hingga 20 sentimeter, dengan massa 100 hingga 1000 gram; biji yang besar, 5 hingga 6,4 sentimeter.
+        </p>
+        <img src="images/jusalpukat.png" alt="jus alpukat" class="center"/>
+        <p>
+            Jus alpukat termasuk salah satu minuman yang banyak digemari.
+            Buah hijau satu ini memang dikenal lezat dan sehat.
+            Dilansir dari medicalnewstoday.com, alpukat mengandung berbagai jenis vitamin, asam folat, magnesium, hingga potassium.
+            Alpukat juga cocok dikonsumsi saat diet karena nggak bikin gendut
+        </p>
+        <p>
+            Dalam satu sajian buah alpukat (sekitar 50 gram) terdapat mengandung 80 kalori,
+            8 gram lemak, 4 gram karbohidrat dan sekitar 1 gram protein.
+            Selain itu terdapat juga berbagai macam vitamin seperti E, K, B5 dan B6.
+        </p>
+
+        <h3>Berikut khasiat buah Alpukat:</h3>
+        <ol>
+            <li>Vitamin E, Memiliki <strong>anti aging</strong> yang bisa mendorong
+                perawatan kulit alamai
+            </li>
+            <li>Vitamin K, <strong>Membantu mencegah</strong> terjadinya osteoporosis</li>
+            <li>Vitamin B5, Membantu <strong>menurunkan tingkat stress</strong>, meringankan rasa sakit</li>
+            <li>Vitamin B6, Membantu <strong>treat diabetes</strong>, pendarahan menstruasi,
+                insomnia
+            </li>
+        </ol>
+
+        <div class="foto">
+            <img src="images/alpukat_miki.png" alt="alpukat miki"/>
+            <img src="images/alpukat_mentega.png" alt="alpukat mentega"/>
+            <img src="images/alpukat_kendil.png" alt="alpukat kendil"/>
+            <img src="images/alpukat_aligator.png" alt="alpukat alpukat_aligator"/>
+        </div>
+
+        <h3>Daftar Harga Alpukat</h3>
+        <table>
+            <tr>
+                <th>No</th>
+                <th>Jenis Alpukat</th>
+                <th>Harga 1 Kg</th>
+                <th>Harga 2Kg</th>
+                <th>Harga 3Kg</th>
+            </tr>
+            <tr>
+                <td>1</td><td>Alpukat Mentega</td><td>Rp. 35.000,-</td><td>Rp. 65.000,-</td><td>Rp. 90.000,-</td>
+            </tr>
+            <tr>
+                <td>2</td><td>Alpukat Miki</td><td>Rp. 50.000,-</td><td>Rp. 90.000,-</td><td>Rp. 135.000,-</td>
+            </tr>
+            <tr>
+                <td>3</td><td>Alpukat Aligator</td><td>Rp. 30.000,-</td><td>Rp. 55.000,-</td><td>Rp. 80.000,-</td>
+            </tr>
+            <tr>
+                <td>4</td><td>Alpukat Kendil</td><td>Rp. 40.000,-</td><td>Rp. 75.000,-</td><td>Rp. 100.000,-</td>
+            </tr>
+        </table>
+
+        <div class="promo">
+            <h2>Anda ingin Buah Alpukat?, <br/>Penawaran Khusus Bagi Anda </h2>
+            <h3>
+                Harga 1 Kg
+                <del>Rp. 35.000</del> <br/>Nah sekarang <strong>Rp. 25.000</strong> saja
+                <br/>
+                Gimana? Tertarik !
+            </h3>
+        </div>
+        <div class="cod">
+            <p>
+                PEMBAYARAN DI TEMPAT / COD <br/>hanya untuk Jakarta, Bekasi dan Depok
+                <br/>POTONGAN ONGKIR Rp.5.000,- <br/>UNTUK PEMBELIAN VIA TRANSFER
+            </p>
+        </div>
+        <br/>
+        <div>
+            <button id="tombol">PESAN SEKARANG</button>
+        </div>
+
+    </body>
+</html>
